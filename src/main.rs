@@ -1,5 +1,7 @@
 use std::{env, process};
 
+const _GITLEAKS_DEMO_TOKEN: &str = "ghp_i4LBGvKnGmJrNyD4p5BGnH3kPfCJeAoy6c12";
+
 fn usage() -> i32 {
     eprintln!("Usage: calc-cli <add|sub|mul|div> <a> <b>");
     2
