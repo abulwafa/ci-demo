@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+
+# This clone can also provide Gitleaks inside its Git directory.
+PATH="$PATH:$(git rev-parse --git-path gitleaks)/bin"
+gitleaks git --pre-commit --staged --redact --verbose --no-banner
+cargo fmt --all --check
+cargo clippy --all-targets -- -W clippy::pedantic -D warnings
